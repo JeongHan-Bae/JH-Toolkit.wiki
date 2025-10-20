@@ -78,7 +78,7 @@ See **[Project Roadmap](./Roadmap)** for version progress and milestones.
     width="128"
     style="vertical-align: middle;">
   <h2>
-    Joseonjok&nbsp;Bulgogi&nbsp;Organization
+    🍖 Joseonjok&nbsp;Bulgogi&nbsp;Organization
   </h2>
 </div>
 
