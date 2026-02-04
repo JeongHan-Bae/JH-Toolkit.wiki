@@ -69,17 +69,20 @@ Earlier development stages (prior to this date) are regarded as *early-phase evo
 
 ---
 
-### **Late 2025 → Early 2026**
+### **February 2026**
 
-* Target release for **1.4.0**, followed by the creation of the **1.4.x-LTS** branch.
-* At this stage:
+* **1.4.0** is officially released.
+* The **1.4.x-LTS** branch is created directly from `main` at the 1.4.0 release point.
+* **1.4.x-dev** does not yet have a finalized development plan and remains intentionally flexible,
+  pending real-world usage feedback from early adopters.
+* The **1.4.0-dev** branch remains temporarily active to:
 
-  * **1.3.x** enters *stabilization*, continuing as LTS with maintenance and minor enhancements.
-  * **1.2.x-Maintenance** transitions to **1.2.x-EOL** (End of Life).
-  * **1.1.x** and **1.0.x** remain archived as historical milestones (tags retained).
-* During the late 1.4.x lifecycle (when 1.3.x is ready to enter the Maintenance phase),
-  test suites will be **refactored and split** to improve modular clarity —
-  separating legacy compatibility tests from next-generation units.
+  * Support projects that adopted **1.4.0-dev** as an early preview ("try-first") baseline.
+  * Allow these projects to migrate smoothly to **1.4.x-LTS**, which in practice requires
+    only configuration-level changes.
+* Once migration demand subsides, **1.4.0-dev** will be retired in favor of the standard
+  **1.4.x-dev → 1.4.x-LTS** workflow.
+
 
 ---
 
@@ -91,7 +94,8 @@ Earlier development stages (prior to this date) are regarded as *early-phase evo
 | **Sep 2025**              |                        1.3.3-dev · 1.4.0-dev                         | 1.2.x-LTS · 1.3.x-LTS | 1.3.3-dev introduces structural overhaul                                |
 | **Oct 2025**              |             1.3.3-dev → release (tag `JH-Toolkit-1.3.3`)             | 1.3.x-LTS (active)    | 1.3.3 is the final mainline 1.3.x release                               |
 | **Late Oct 2025**         |            1.3.4-LTS (pod refinement, stable) · 1.4.0-dev            | 1.3.x-LTS             | pod finalized; changes synchronized to 1.4.0                            |
-| **Nov 2025 – Early 2026** | 1.3.5-dev (ranges/views extensions) · 1.4.0-dev (next-gen structure) | 1.3.x-LTS · 1.4.x-LTS | 1.3.x-support-dev remains active (until 1.3.x enters Maintenance phase) |
+| **Nov 2025 – Early 2026** | 1.3.5-dev (ranges/views extensions) · 1.4.0-dev (next-gen structure) | 1.3.x-LTS             | 1.3.x-support-dev remains active (until 1.3.x enters Maintenance phase) |
+| **Feb 2026** | 1.4.0-dev (temporary) · 1.4.x-dev (planning phase) | 1.3.x-LTS · 1.4.x-LTS | 1.4.0 released; 1.4.x-LTS branched from main; 1.4.0-dev retained for migration support |
 | **Late 2026 onward**      |                              1.4.x-dev                               | 1.3.x-LTS · 1.4.x-LTS | 1.2.x EOL · 1.1.x / 1.0.x archived                                      |
 
 ---
